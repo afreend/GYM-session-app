@@ -1,0 +1,101 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;Gym Session Booking App&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;link rel="stylesheet" href="style.css"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div class="container"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;h1&gt;💪 Gym Session Booking App&lt;/h1&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="home"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="show('userLogin')"&gt;User Login&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="show('register')"&gt;Register&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="show('adminLogin')"&gt;Admin Login&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="userLogin" class="hidden"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h2&gt;User Login&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="loginUser" placeholder="Username"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="loginPass" type="password" placeholder="Password"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="login()"&gt;Login&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="show('home')"&gt;Back&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="register" class="hidden"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Register&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="regUser" placeholder="Username"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="regPass" type="password" placeholder="Password"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="register()"&gt;Register&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="show('home')"&gt;Back&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="adminLogin" class="hidden"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Admin Login&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="adminPass" type="password" placeholder="Admin Password"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="adminLogin()"&gt;Login&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="show('home')"&gt;Back&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="dashboard" class="hidden"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h2&gt;🏋 Available Sessions&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div id="sessions"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="logout()"&gt;Logout&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="adminDash" class="hidden"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Admin Dashboard&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;input id="sessionName" placeholder="Session Name"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="trainerName" placeholder="Trainer Name"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;input id="sessionTime" placeholder="Session Time"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;br&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="addSession()"&gt;Create Session&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="adminSessions"&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;button onclick="logout()"&gt;Logout&lt;/button&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;div id="popup" class="popup hidden"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;h2&gt;🎉 Session Booked Successfully 🎉&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1">&lt;p id="popupText"&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;p&gt;🔥 Get Ready For Your Workout!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1">&lt;button onclick="closePopup()"&gt;OK&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script src="script.js"&gt;&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
